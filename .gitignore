@@ -1,0 +1,25 @@
+     # Environment variables
+.env
+project2_rag/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+llm/
+sajan/
+*.env
+
+# Output files
+output.json
+quota_tracking.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode / PyCharm
+.idea/
+.vscode/
